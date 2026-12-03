@@ -3,31 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="discription" content="Rymdklubb - en förening för unga som är intresserade av rymden">
     <link rel="stylesheet" href="css/style.css">
-    <title>Rymdklubben</title>
+    <title>Rymdklubben - Startsida</title>
 </head>
 <body>
     <div id="wrapper">
 
         <header>
             <h1>Rymdklubben</h1>
+            <p class="slogan">För unga som drömmer om stjärnorna</p>
         </header>
 
-        <nav>
-            <a href="index.html">Startsida</a>
-            <a href="#">Planeter</a>
-            <a href="#">Astronomifakta</a>
+        <nav aria-label="Huvudmeny">
+            <a href="index.html" class="active" aria-current="page">Startsida</a>
+            <a href="planeter.html">Planeter</a>
+            <a href="fakta.html">Astronomifakta</a>
         </nav>
 
         <main>
+            <section class="hero">
             <h2>Välkommen till Rymdklubben!</h2>
-            <p>En förening för unga som är intresserade av rymden.</p>
+            <p>Vi är en förening för dig mellan 10 till 18 som vill veta mer om planeter, stjärnor och allt det andra som finns där ute. Hos oss tittar vi i teleskop, bygger raketer och lär oss nya saker om unversium tillsammans.</p>
+            <a href="planeter.html" class="knapp">Utforska planeterna</a>
+        </section>
+
+        <section class="om">
+            <h2>Om oss</h2>
+            <p>Rymdklubben startade 2020 av några vänner som inte kunde sluta prata om svarta hål. Idag är vi över 100 medlemmar som träffas varannan vecka.</p>
+            <p>Du behöver inga förkunskaper. Det enda som krävs är nyfikenhet och lust att lära dig mer om rymden.</p>
+        </section>
+
+        <figure class="om-bild">
+            <img src="img/teleskop.jpg" alt="Ungdomar som tittar genom ett teleskop under en stjärnklar natt" width="600" height="400">  
+        </figure>
+
+        <section class="aktiviteter">
+            <h2>Det här gör vi</h2>
+            <article class="kort">
+                <img src="img/raket.jpg" alt="En raket som lyfter mot himlen" width="400" height="260">
+                <h3>raketbygget</h3>
+                <p>Bygg din egen vattenraket och se hur högt den kan flyga. Vi lär oss fysiken bakom.</p>
+            </article>
+
+            <article class="kort">
+                <img src="img/planeter.jpg" alt="planeten" width="400" height="260">
+                <h3>Föreläsning</h3>
+                <p>forskning på denna planeten</p>
+            </article>
+                
+            </section>
+
+            <aside class="nasta traff">
+                <h2>Nästa träff</h2>
+                <p><time datetime="2026-12-12">lördag 12 december</time> kl. 18.00 Stjärnkväll vid observatoriet. Ta med varma kläder!</p>
+
+            </aside>
+
         </main>
+
+    
 
         <footer>
             <p>Rymdklubben 2026</p>
+            <p>kontakt: info@rymdklubben.se</p>
         </footer>
-
+        
     </div>
 </body>
 </html>

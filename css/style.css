@@ -1,9 +1,22 @@
 /* Här skrivs all din CSS */
+* {
+    box-sizing: border-box;
+}
 
 body {
+    margin: 0;
     background-color: rgb(10, 10, 30);
     color: white;
     font-family: Arial, sans-serif;
+    line-height: 1,6;
+}
+img {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
 }
 
 #wrapper {
@@ -51,4 +64,6 @@ main p {
     font-size: 20px;
     line-height: 1.6;
 }
+
+
 
