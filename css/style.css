@@ -8,7 +8,7 @@ body {
     background-color: rgb(10, 10, 30);
     color: white;
     font-family: Arial, sans-serif;
-    line-height: 1,6;
+    line-height: 1.6;
 }
 img {
     max-width: 100%;
@@ -27,7 +27,7 @@ img {
 
 header {
     background-color: rgba(82, 69, 155, 1);
-    padding: 30px, 20px;
+    padding: 30px 20px;
     text-align: center;
 }
 
@@ -54,7 +54,7 @@ nav a {
     color: white;
     text-decoration: none;
     font-size: 20px;
-    padding-bottom: 4px
+    padding-bottom: 4px;
 }
 
 nav a:hover {
@@ -75,7 +75,7 @@ main {
     "aktiviteter aktiviteter"
     "traff traff";  
     gap: 40px;
-    padding: 40 px 0;  
+    padding: 40px 0;  
 }
 
 .hero {
@@ -131,6 +131,9 @@ main {
 
 .om-bild img {
     border-radius: 10px;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
 }
 
 .aktiviteter {
@@ -168,8 +171,9 @@ main {
 .nasta-traff {
     grid-area: traff;
     background-color: rgba(82, 69, 155, 1) ;
-    padding: 10px 20px;
-    font-size: 14px;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
 }
 
 .nasta-traff h2 {
